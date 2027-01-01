@@ -1,21 +1,20 @@
-# FYPTT TikTok Downloader
+# FYPTT TikTok Video Downloader
 
-![FYPTT TikTok Downloader banner](media-generation-premium-wide-banner-image-for-0-c2cfa7a9-284c-4037-941d-ac2dd136be29.webp)
+![FYPTT TikTok Video Downloader banner](media-generation-premium-wide-banner-image-for-0-c2cfa7a9-284c-4037-941d-ac2dd136be29.webp)
 
-## What is FYPTT?
+**FYPTT TikTok Video Downloader** is the free browser tool at [fyptt.co.uk](https://fyptt.co.uk/) for saving public TikTok videos you own or have permission to use. This GitHub page is an official supporting profile — the tool itself lives on the fyptt.co.uk homepage.
 
-**FYPTT** is a free online TikTok downloader at [fyptt.co.uk](https://fyptt.co.uk/). Paste a public TikTok link, then choose MP4 video, MP3 audio or a public story to save in your browser — with no app and no sign-up.
+Paste a public link on the site and choose MP4 video, MP3 audio or a public Story. It works without installing an app or creating an account, on phones, tablets and computers.
 
-FYPTT is intended for public content you own or have permission to save. It does not provide private or restricted content.
+FYPTT is for permitted, public content only. It does not provide private or restricted material, remove copyright, or grant reuse rights, and it is not affiliated with TikTok or ByteDance.
 
-## Official tools
+## Format pages
 
-| Tool | What it does | Official page |
-| --- | --- | --- |
-| TikTok Video Downloader | Download a public TikTok video from its link | https://fyptt.co.uk/ |
-| TikTok MP4 Downloader | Save a public TikTok video as MP4 | https://fyptt.co.uk/tiktok-mp4/ |
-| TikTok MP3 Downloader | Extract TikTok audio as MP3 | https://fyptt.co.uk/tiktok-mp3/ |
-| TikTok Story Downloader | Download a public TikTok story | https://fyptt.co.uk/tiktok-story-downloader/ |
+Each format has its own page on the domain:
+
+- [TikTok MP4 page](https://fyptt.co.uk/tiktok-mp4/) — save a public video as an MP4 file
+- [TikTok MP3 page](https://fyptt.co.uk/tiktok-mp3/) — extract the audio as MP3
+- [TikTok Story page](https://fyptt.co.uk/tiktok-story-downloader/) — keep a public Story
 
 ## Official videos
 
@@ -26,14 +25,12 @@ FYPTT is intended for public content you own or have permission to save. It does
 
 ## Documentation
 
-Guides and answers are in the [fyptt-tiktok-downloader repository](https://github.com/fyptt-downloader/fyptt-tiktok-downloader), including how-to, MP3, story and FAQ pages.
+Guides and answers are in the [fyptt-tiktok-downloader repository](https://github.com/fyptt-downloader/fyptt-tiktok-downloader).
 
 ## Contact
 
-- Website: [fyptt.co.uk](https://fyptt.co.uk/)
-- Email: contact@fyptt.co.uk
-- Location: United Kingdom
+- Email: fyptt.co.uk@gmail.com
 
 Please only download public content you own or have permission to save.
 
-Updated: 28 December 2026
+Updated: 1 January 2027
